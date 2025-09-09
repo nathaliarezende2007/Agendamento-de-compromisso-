@@ -1,0 +1,44 @@
+body{
+    font-size: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 20px;
+
+}
+.formulario{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.1);
+}
+label{
+    display: block;
+    margin-top: 10px;
+}
+
+input{
+    padding: 5px;
+    margin-top: 5px;
+    width: 200px;
+}
+
+button{
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.cartao{
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    display: inline-block;
+    box-shadow: 0 0 10px rgd(0, 0, 0, 0.1);
+}
